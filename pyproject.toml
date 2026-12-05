@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "freefootage"
+version = "0.1.0"
+description = "License-aware open stock footage discovery and MCP tools"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+freefootage = "freefootage.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["freefootage*"]

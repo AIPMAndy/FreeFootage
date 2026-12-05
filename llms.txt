@@ -1,0 +1,11 @@
+# FreeFootage
+> Local-first, license-aware video discovery for AI agents. Open-source code; footage retains original license.
+
+Run `python3 -m freefootage mcp` from the project directory using a local stdio MCP client. See README.md for setup. There is no public MCP HTTP endpoint in v0.1.
+
+## Tools
+- search_footage(query, resolution="any", aspect="any", limit=10, candidates_only=true): return original video URL, source and license evidence. No download.
+- get_asset(asset_id): refresh metadata by numeric Commons page ID.
+- download_footage(asset_id, confirmed): only after explicit user confirmation. Refuse review licenses. Save license record.
+
+Candidate status is not legal clearance. Verify original page and non-copyright rights. No results is a valid outcome. Never fabricate previews or rights.

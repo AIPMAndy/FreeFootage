@@ -1,0 +1,28 @@
+test_cc0 (test_core.CoreTests.test_cc0) ... ok
+test_ccby (test_core.CoreTests.test_ccby) ... ok
+test_download_sidecar_and_no_overwrite (test_core.CoreTests.test_download_sidecar_and_no_overwrite) ... ok
+test_download_wrong_content_type (test_core.CoreTests.test_download_wrong_content_type) ... ok
+test_empty (test_core.CoreTests.test_empty) ... ok
+test_filters (test_core.CoreTests.test_filters) ... ok
+test_host_spoof (test_core.CoreTests.test_host_spoof) ... ok
+test_license_mismatch (test_core.CoreTests.test_license_mismatch) ... ok
+test_missing_author (test_core.CoreTests.test_missing_author) ... ok
+test_no_confirmation (test_core.CoreTests.test_no_confirmation) ... ok
+test_redirect_refused (test_core.CoreTests.test_redirect_refused) ... ok
+test_restrictions (test_core.CoreTests.test_restrictions) ... ok
+test_review_no_download (test_core.CoreTests.test_review_no_download) ... ok
+test_sharealike (test_core.CoreTests.test_sharealike) ... ok
+test_unrecognized_license (test_core.CoreTests.test_unrecognized_license) ... ok
+test_validation (test_core.CoreTests.test_validation) ... ok
+test_bad_version (test_mcp.MCPTests.test_bad_version) ... ok
+test_stdio_process (test_mcp.MCPTests.test_stdio_process) ... ok
+test_tool_result (test_mcp.MCPTests.test_tool_result) ... ok
+test_unknown_argument (test_mcp.MCPTests.test_unknown_argument) ... ok
+test_unknown_tool (test_mcp.MCPTests.test_unknown_tool) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.826s
+
+OK
+
+Verification scope: synthetic API fixtures, local stdio subprocess and local file I/O. Live Commons API request failed due to DNS resolution in the execution environment; no third-party footage downloaded. No Codex/Claude host smoke test or public repository deployment performed.
